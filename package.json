@@ -1,13 +1,16 @@
 {
-  "name": "sgi-renovar-ocr-worker",
-  "version": "0.1.0",
+  "name": "sgi-renovar-ocr-worker-real",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "node ocr-worker.js"
+    "start": "node ocr-worker-real.js"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.49.1",
-    "dotenv": "^16.4.7"
+    "dotenv": "^16.4.7",
+    "pdf-parse": "^1.1.1",
+    "mammoth": "^1.8.0",
+    "tesseract.js": "^5.1.1"
   }
 }
